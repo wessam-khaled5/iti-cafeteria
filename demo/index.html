@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITI Cafeteria | Interactive Portfolio Demo</title>
+    <meta name="description" content="Interactive demo of ITI Cafeteria — a full-stack PHP & MySQL cafeteria ordering and admin management system.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Portfolio Demo Control Ribbon -->
+    <header class="demo-bar">
+        <div class="demo-bar-inner">
+            <div class="demo-pill">
+                <span class="demo-dot"></span>
+                <span>ITI Cafeteria — Interactive Portfolio Demo</span>
+                <span class="opacity-50 d-none d-md-inline">| PHP &amp; MySQL Architecture (Simulated via localStorage)</span>
+            </div>
+            <div class="demo-actions">
+                <button class="btn-demo" id="switchCustomerBtn" type="button">
+                    <i class="fas fa-mug-hot"></i> Customer View
+                </button>
+                <button class="btn-demo" id="switchAdminBtn" type="button">
+                    <i class="fas fa-shield-alt"></i> Admin Dashboard
+                </button>
+                <button class="btn-demo btn-demo-subtle" id="showLoginBtn" type="button">
+                    <i class="fas fa-sign-in-alt"></i> Login Page
+                </button>
+                <button class="btn-demo btn-demo-subtle" id="resetDemoBtn" type="button" title="Reset orders, products, and users to defaults">
+                    <i class="fas fa-rotate-left"></i> Reset
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- App Root -->
+    <div id="app"></div>
+
+    <!-- Modal for Add/Edit Product or User -->
+    <div class="modal fade" id="demoModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg" style="border-radius: 24px; overflow: hidden;">
+                <div class="modal-header border-0 text-white" style="background: #432818;">
+                    <h5 class="modal-title font-display fw-bold" id="demoModalTitle">Modal</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4" id="demoModalBody"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toasts -->
+    <div class="toast-container-demo" id="toastContainer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
