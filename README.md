@@ -1,6 +1,11 @@
 # ☕ ITI Cafeteria Management System
 
-A full-stack **PHP & MySQL** cafeteria ordering and administration web application built with an MVC architecture — plus an **interactive client-side portfolio demo** ready for instant deployment on **Vercel**.
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-432818?style=for-the-badge&logo=vercel&logoColor=white)](https://demo-swart-omega.vercel.app)
+[![GitHub Repo](https://img.shields.io/badge/Source%20Code-GitHub-d4a373?style=for-the-badge&logo=github&logoColor=432818)](https://github.com/wessam-khaled5/iti-cafeteria)
+
+> 🌐 **Try the Live Interactive Demo:** [https://demo-swart-omega.vercel.app](https://demo-swart-omega.vercel.app)
+
+A full-stack **PHP & MySQL** cafeteria ordering and administration web application built with an MVC architecture — plus an **interactive client-side portfolio demo** deployed on **Vercel**.
 
 ## ✨ Key Features
 
